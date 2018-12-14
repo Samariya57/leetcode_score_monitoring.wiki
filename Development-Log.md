@@ -10,5 +10,9 @@ Log of what you've done during the week (can be a bulleted list or as detailed a
 Accomplishment: 
  - Created the Scraping Script to crawl the following data
 
+![](https://trello-attachments.s3.amazonaws.com/5c115dd942aada71126aca8a/5c115eb1baec0411ef95ab54/bf14db4b66338c57bbac66f4d0156a43/Screen_Shot_2018-12-14_at_4.11.26_PM.png)
+
 Obstacles: 
  - There are multiple html templates for the user's LeetCode profile. One with contest information (with a chart) and one with out. So I updated the code to handle both possible templates.
+
+More details can be found in the [Trello Board](https://trello.com/c/1nNCkuTu/3-scraping-leetcode-api) 
