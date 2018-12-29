@@ -15,4 +15,14 @@ Accomplishment:
 Obstacles: 
  - There are multiple html templates for the user's LeetCode profile. One with contest information (with a chart) and one with out. So I updated the code to handle both possible templates.
 
+# Week 2 - Dec, 21st 2018
+
+Accomplishment: 
+ - Created database Schema 
+
+# Week 3 - Dec, 28th 2018
+
+Accomplishment: 
+ - Created airflow scheduler
+
 More details can be found in the [Trello Board](https://trello.com/c/1nNCkuTu/3-scraping-leetcode-api) 
