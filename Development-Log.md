@@ -26,3 +26,18 @@ Accomplishment:
  - Created airflow scheduler
 
 More details can be found in the [Trello Board](https://trello.com/c/1nNCkuTu/3-scraping-leetcode-api) 
+
+
+# Week 4 - Jan, 11th 2018
+
+Accomplishment: 
+ - Set up PostreSQL as the main database for both application and airflow 
+
+More details can be found in the [Trello Board](https://trello.com/c/1nNCkuTu/3-scraping-leetcode-api) 
+
+# Week 5 - Jan, 18th 2018
+
+Accomplishment: 
+ - Set up Dash webapp and tested the application and deployed into AWS 
+
+More details can be found in the [Trello Board](https://trello.com/c/1nNCkuTu/3-scraping-leetcode-api) 
