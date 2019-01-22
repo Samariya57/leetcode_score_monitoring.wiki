@@ -40,4 +40,6 @@ More details can be found in the [Trello Board](https://trello.com/c/1nNCkuTu/3-
 Accomplishment: 
  - Set up Dash webapp and tested the application and deployed into AWS 
 
+![](https://trello-attachments.s3.amazonaws.com/5c115dd942aada71126aca8a/5c115e5622cddc60bd8e0d11/1e3505648bb188b37693946a276452be/Screen_Shot_2019-01-21_at_11.41.44_PM.png)
+
 More details can be found in the [Trello Board](https://trello.com/c/1nNCkuTu/3-scraping-leetcode-api) 
